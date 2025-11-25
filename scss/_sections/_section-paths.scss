@@ -1,0 +1,129 @@
+// .section-paths {
+//     padding: 40px 0;
+//     background: $light-gray;
+    
+//     .heading-paths {
+//         font-size: 25px;
+//         font-weight: 700;
+//         color: $blue;
+//         margin-bottom: 32px;
+//     }
+
+//     .wrapper-paths {
+       
+//         .block-paths {
+//             background: $white;
+//             margin-bottom: 32px;
+//             border-radius: 8px;
+//             cursor: pointer;
+
+            
+
+//             img {
+//                 width: 100%;
+//             }
+
+//             .paths-info {
+//                 padding: 24px 16px;
+//                 background: $white;
+//                 border-bottom-left-radius: 8px;
+//                 border-bottom-right-radius: 8px;
+
+//                 .path-title {
+//                     font-size: 20px;
+//                     font-weight: 700;
+//                     color: $blue;
+//                     margin-bottom: 16px;
+//                 }
+
+//                 .path-text {
+//                     font-size: 16px;
+//                     font-weight: 400;
+//                     line-height: 24px;
+//                     color: $dark-gray;
+//                 }
+//             }
+//         }
+//     }
+    
+// }
+
+
+
+    .section-paths {
+        padding: 80px 0;
+        background: $light-gray;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            padding: 40px 0;
+        }
+
+        .heading-paths {
+            font-size: 36px;
+            font-weight: 700;
+            color: $blue;
+            margin-bottom: 50px;
+
+            @media screen and (max-width: $breakpoint-lg) {
+                font-size: 30px;
+                text-align: center;
+            }
+        }
+
+        .wrapper-paths {
+            //display: flex;
+           // justify-content: space-between;
+           display: grid;
+           grid-template-columns: repeat(4, 1fr);
+           grid-column-gap: 30px;
+
+            @media screen and (max-width: $breakpoint-lg) {
+                grid-template-columns: repeat(1, 1fr);
+                gap: 30px;
+            }
+           
+
+            .block-paths {
+                //width: 23%;
+                background: $white;
+                border-radius: 8px;
+                cursor: pointer;
+
+                  &:hover {
+                    box-shadow: 0 20px 25px rgba($color: #C6DEEB, $alpha: 1.0);
+                }
+                .paths-image {
+                   width: 100%;
+                   display: block;
+                   
+                    img {
+                        width: 100%;
+                        height: auto;
+                        object-fit: cover;
+                        display: block;
+
+                        @media screen and (max-width: $breakpoint-lg) {
+                            width: 100%;
+                        }
+                    }    
+                }
+                .paths-info {
+                    padding: 24px 16px;
+
+                    .path-title {
+                        font-size: 20px;
+                        font-weight: 700;
+                        color: $blue;
+                        margin-bottom: 16px;
+                    }
+
+                    .path-text {
+                        font-size: 16px;
+                        font-weight: 400;
+                        line-height: 24px;
+                        color: $dark-gray;
+                    }
+                }
+            }
+        }
+    }

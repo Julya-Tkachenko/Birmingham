@@ -1,0 +1,101 @@
+.section-frequently-asked {
+    padding: 80px 0;
+    background: $white;
+
+    @media screen and (max-width: $breakpoint-lg) {
+        padding: 40px 0;
+    }
+
+        .basic-wrapper {
+            max-width: 960px;
+
+        .frequently-asked-heading {
+            font-size: 25px;
+            font-weight: 700;
+            line-height: 33px;
+            color: $blue;
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .frequently-asked-text {
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 27px;
+            text-align: center;
+            color: $dark-gray;
+            margin-bottom: 65px;
+            @media screen and (max-width: $breakpoint-lg) {
+                margin-bottom: 35px;
+            }
+        }
+
+        .freq-part {
+            display: block;
+            cursor: pointer;
+
+            .freq-part-title {
+                font-size: 22px;
+                font-weight: 700;
+                line-height: 29px;
+                color: $dark;
+                position: relative;
+                margin-bottom: 24px;
+                padding-bottom: 24px;
+                border-bottom: 2px solid $middle-gray;
+
+                &::after {
+                    position: absolute;
+                    display: block;
+                    content: "";
+                    width: 9px;
+                    height: 9px;
+                    top: 16px;
+                    right: 5px;
+                    border-top: 2px solid $pink;
+                    border-right: 2px solid $pink;
+                    transform: rotate(135deg);
+                }
+            }
+
+            .freq-part-desc {
+                margin-bottom: 45px;
+                display: none;
+
+                p {
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                    color: $dark-gray;
+                    margin-bottom: 24px;
+                }
+
+                .freq-menu {
+                    
+                    li {
+                        font-size: 16px;
+                        font-weight: 400;
+                        line-height: 24px;
+                        color: $dark-gray; 
+                        list-style-type: disc;
+                        list-style-position: inside;
+                    }
+                }
+            }
+        }
+    }
+
+    .freq-part.open {
+        .freq-part-desc {
+            display: block;
+        }
+
+        .freq-part-title {
+            border-bottom: 2px solid $pink;
+
+            &::after {
+                transform: rotate(-45deg);
+            }
+        }
+    }
+}

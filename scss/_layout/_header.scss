@@ -1,0 +1,373 @@
+.basic-width {
+	max-width: 1280px;
+	margin: 0 auto;
+}
+
+.header-top {
+	padding: 20px 0px;
+	background: $blue;
+}
+
+
+.header-wrapper {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+
+	.header-btn {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+
+		.referral-button {
+			margin-right: 12px;
+			
+    		@media screen and (max-width: $breakpoint-lg)  {
+				display: none;
+			}
+
+			.ref-btn {
+				padding: 14px 24px;
+				text-align: center;
+				color: $dark;
+				border: 2px solid $light-blue;
+				background: $light-blue;
+				border-radius: 8px;
+				font-size: 16px;
+				display: block;
+				transition: all 0.3s ease;
+
+				&:hover {
+					border: 2px solid $middle-blue;
+					background-color: $light-blue2;	
+				}
+			}
+		}
+
+		.donate-button {
+			margin-right: 12px;
+
+			@media screen and (max-width: $breakpoint-lg)  {
+				display: none;
+			}
+
+			.don-btn {
+				padding: 16px 64px 16px 24px;
+				text-align: center;
+				color: $white;
+				font-size: 14px;
+				font-weight: 600;
+				border: 2px solid $pink;
+				border-radius: 26px;
+				background: $pink;
+				position: relative;
+				display: inline-block;
+				transition: all 0.3s ease;
+			
+				&::before {
+					position: absolute;
+					display: block;
+					content: "";
+					width: 52px;
+					height: 51px;
+					background-image: url(../img/Group11.png);
+					top: -3px;
+					right: -2px;
+					background-size: cover;
+				}
+
+				
+				&:hover {
+					border: 2px solid $dark-pink;
+					background-color: $dark-pink;	
+				}
+			}
+		}
+
+		.search-button {
+			position: relative;
+			width: 52px;
+			height: 53px;
+			background: url(../img/Search.png) no-repeat center/cover;
+			margin-right: 12px;
+			cursor: pointer;
+			.ser-btn {
+				position: absolute;
+				top: 0;
+				left: 0;
+				width: 100%;
+				height: 100%;
+				display: block;
+			}
+		}
+
+		.body-button {
+			width: 52px;
+			height: 52px;
+			background: url(../img/body_2.png);
+			background-repeat: repeat;
+			cursor: pointer;
+		}
+
+		.menu-button {
+			width: 22px;
+			height: 20px;
+			background: url(../img/icon-menu.png);
+			background-repeat: no-repeat;
+			margin-top: 15px;
+			display: none;
+		}
+
+		.burger {
+			position: relative;
+			width: 30px;
+			height: 22px;
+			cursor: pointer;
+			display: none;
+			z-index: 100;
+
+			span,
+			&::before,
+			&::after {
+				content: "";
+				position: absolute;
+				left: 0;
+				width: 100%;
+				height: 3px;
+				background-color: $white;
+				transition: all 0.3s ease;
+				border-radius: 2px;
+			}
+
+			span {
+				top: 50%;
+				transform: translateY(-50%);
+			}
+
+			&::before {
+				top: 0;
+			}
+
+			&::after {
+				bottom: 0;
+			}
+
+			&.active {
+				span {
+					transform: translateY(-50%) rotate(45deg);
+				}
+
+				&:before {
+					transform: translateY(10px) rotate(-45deg);
+				}
+
+				&::after {
+					opacity: 0;
+				}
+			}
+
+			@media screen and (max-width: $breakpoint-lg) {
+				display: block;
+				margin-left: 20px;
+			}
+		}
+	}	
+}
+
+.header-bottom {
+	background: #0E4F7E;
+
+	@media screen and (max-width: $breakpoint-lg) {
+		display: none;
+	}
+
+	.menu {
+		display: flex;
+		justify-content: space-between;
+		width: 640px;
+
+		li {
+			position: relative;
+
+			a {
+				font-size: 17px;
+				font-weight: 600;
+				color: $white;
+				display: block;
+				padding: 20px 0;
+			}
+
+			&:hover > a {
+				color: $pink;
+				transition: all 0.2s ease;
+			}
+
+            /* Підменю */
+			.header-sublist-wrap {
+				position: absolute;
+				top: 100%;
+				left: -95px;
+				background: $white;
+				opacity: 0;
+				visibility: hidden;
+				transform: translateY(10px);
+				transition: all 0.3s ease;
+				width: 285px;
+				text-align: start;
+				padding: 20px;
+				z-index: 10;
+				
+				.header-sublist {
+					li a {
+						display: block;
+						color: $dark-gray;
+						padding: 10px 20px;
+						font-size: 15px;
+						font-weight: 500;
+						text-decoration: none;
+						transition: all 0.2s ease;
+
+						&:hover {
+						color: $pink; // колір при наведенні
+						background: rgba(14, 79, 126, 0.1); // легкий фон при hover
+						border-bottom: 1px solid $pink;
+						padding-bottom: 10px;
+						transition: all 0.2s ease;
+						}
+
+						&::after {
+							display: none;
+						}
+					}
+				}
+			}
+
+			  &:hover .header-sublist-wrap {
+				opacity: 1;
+				visibility: visible;
+				transform: translateY(0);
+      		}
+		}
+
+		.has-submenu {
+			position: relative;
+			a::after {
+				position: absolute;
+				content: "";
+				width: 8px;
+				height: 8px;
+				right: -21px;
+				top: 22px;
+				border-bottom: 2px solid $white;
+				border-right: 2px solid $white;
+				transform: rotate(45deg);
+				transition: all 0.3s ease;	
+			}
+
+			&:hover > a {
+				color: $pink;
+
+				&::after {
+					border-color: $pink;
+				}
+			}	
+		}
+	}
+}
+
+.header-menu {
+	display: none;
+}
+
+@media screen and (max-width: $breakpoint-lg) {
+
+  .header-menu {
+    position: relative;
+    width: 100%;
+	height: 100vh;
+    background: #0E4F7E;
+    flex-direction: column;
+    align-items: flex-start;
+	padding: 20px; // початковий padding для плавного відкриття
+   
+
+    &.active {
+      display: flex; // показуємо при натисканні на бургер
+    }
+
+    .menu {
+      flex-direction: column;
+      width: 100%;
+      gap: 10px;
+
+      li {
+        width: 100%;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+
+        a {
+          display: block;
+          width: 100%;
+          padding: 15px 0;
+          color: #fff;
+          font-size: 16px;
+          font-weight: 400;
+          text-align: left;
+        }
+      }
+
+      .has-submenu {
+        a::after {
+          display: none; // стрілку прибираємо в мобільній версії
+        }
+
+        .header-sublist-wrap {
+          display: none;
+          flex-direction: column;
+          background: #fff;
+          width: 100%;
+          padding: 10px;
+          border-radius: 8px;
+          margin-top: 8px;
+        }
+
+        &.open {
+          .header-sublist-wrap {
+            display: flex; // відкривається при натисканні   
+          }
+        }
+      }
+    }
+  }
+}
+
+.header-light {
+	.header-top {
+		background-color: $light-blue2;
+	}
+
+	.header-wrapper {
+		.header-btn {
+			.referral-button {
+				.ref-btn {
+					border: 2px solid $middle-blue;
+				}
+			}
+			.search-button {
+				background-color: $light-gray2;
+				border-radius: 50%;
+			}
+			.burger {
+				span,
+				&::before,
+				&::after {
+					background-color: $dark;
+				}
+			}
+		}
+	}
+}
+
+body.no-scroll {
+    overflow: hidden;
+    height: 100vh;
+}

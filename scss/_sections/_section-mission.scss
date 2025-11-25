@@ -1,0 +1,57 @@
+.section-mission {
+    padding: 80px 0;
+    background: $white;
+
+    @media screen and (max-width: $breakpoint-lg) {
+        padding: 40px 0;
+    }
+
+    .wrapper-mission {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            flex-direction: column-reverse;
+            gap: 24px;
+        }
+
+        .mission-info {
+            width: 47%;
+
+            @media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+            }
+
+            .mission-heading {
+                font-size: 36px;
+                font-weight: 700;
+                color: $blue;
+                margin-bottom: 24px;
+
+                @media screen and (max-width: $breakpoint-lg) {
+                    font-size: 30px;
+                }
+            }
+
+            p{
+                font-size: 16px;
+                font-weight: 600;
+                line-height: 30px;
+                color: $dark-gray;
+            }  
+        }
+
+        .mission-image {
+            width: 47%;
+            @media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+            }
+            img {
+                width: 100%;
+                height: auto;
+                object-fit: cover;
+            }
+        }
+    }
+}

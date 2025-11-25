@@ -1,0 +1,129 @@
+.section-help {
+    padding: 80px 0;
+    background: #1E1934;
+    position: relative;
+
+    @media screen and (max-width: $breakpoint-lg) {
+        padding: 40px 0;
+    }
+
+    &::after {
+        position: absolute;
+        display: block;
+        content: "";
+        width: 319px;
+        height: 274px;
+        background: url(../img/Decor.png);
+        background-repeat: no-repeat;
+        top: 2px;
+        left: 1px;
+    }
+
+    &::before {
+        position: absolute;
+        display: block;
+        content: "";
+        width: 458px;
+        height: 395px;
+        background: url(../img/Decor-1.png);
+        background-repeat: no-repeat;
+        bottom: -30px;
+        right: -104px;
+    }
+
+    .wrapper-help {
+        display: flex;
+        justify-content: space-between;
+        margin: 0 auto;
+        background: #00355F;
+        position: relative;
+        z-index: 5;
+        align-items: center;
+        max-width: 1160px;
+        border-radius: 16px;
+        overflow: hidden;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .help-info {
+            width: 54%;
+            border-radius: 16px;
+            padding: 10px 60px;
+
+            @media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+                padding: 0 30px;
+            }
+
+            .help-title {
+                font-size: 36px;
+                font-weight: 700;
+                line-height: 47px;
+                color: #fff;
+                margin-bottom: 24px;
+
+                @media screen and (max-width: $breakpoint-lg) {
+                    font-size: 30px;
+                    text-align: center;
+                    margin-top: 20px;
+                }   
+            }
+
+            
+           .help-text {
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 27px;
+                color: #fff;
+                margin-bottom: 32px;
+            }
+
+            .donate-button {
+                .don-btn {
+                   @media screen and (max-width: $breakpoint-lg) {
+                    display: block;
+                   }
+                }
+            }
+        }
+
+        .help-img {
+            width: 45%;
+            border-radius: 16px;
+
+            @media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+                overflow: hidden;
+                padding: 0 30px;
+            }
+
+            img {
+                max-width: 100%;
+                height: auto;
+                object-fit: cover;
+
+                @media screen and (max-width: $breakpoint-lg) {
+                    width: 100%;
+                    border-radius: 24px;
+                    border-radius: 24px;
+                  
+                }
+            }
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+

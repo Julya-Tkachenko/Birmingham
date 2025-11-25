@@ -1,0 +1,79 @@
+.section-care-services {
+    padding: 80px 0;
+    background: $light-gray;
+
+    @media screen and (max-width: $breakpoint-lg) {
+        padding: 40px 0;
+    }
+
+    .care-services-heading {
+        font-size: 36px;
+        font-weight: 700;
+        color: $blue;
+        margin-bottom: 24px;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            font-size: 30px;
+            text-align: center;
+        }
+    }
+
+    .care-services-wrapper {
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        grid-template-rows: repeat(3,1fr);
+        grid-gap: 33px;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            grid-template-columns: repeat(1, 1fr);
+        }
+
+        .care-services-block {
+            cursor: pointer;
+            &:hover {
+                box-shadow: 0 20px 25px #c6deeb;
+            }
+
+            .care-services-image {
+                img {
+                    width: 100%;
+                    height: auto;
+                    object-fit: cover;
+                }
+            }
+            .care-services-info {
+                padding: 30px 16px;
+                background: $white;
+                border-bottom-left-radius: 8px;
+                border-bottom-right-radius: 8px;
+
+                .care-services-subtitle {
+                    font-size: 20px;
+                    font-weight: 700;
+                    margin-bottom: 20px;
+                    color: $blue;
+                } 
+
+                p {
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                    color: $dark-gray;
+                    margin-bottom: 24px;
+                }
+            }
+
+            .care-services-button {
+
+                .care-services-btn {
+                    padding: 14px 24px;
+
+                    @media screen and (max-width: $breakpoint-lg) {
+                        display: block;
+                    }
+                }
+            }
+        }
+    }
+}
+

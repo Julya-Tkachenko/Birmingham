@@ -1,0 +1,121 @@
+.section-heart {
+    padding: 60px 0;
+
+    @media screen and (max-width: $breakpoint-lg) {
+        padding: 40px 0;
+    }
+
+    .wrapper-heart {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .img-heart {
+           width: 47%;
+            @media screen and (max-width: $breakpoint-lg) {
+                    width: 100%;
+            }
+            img {
+                max-width: 100%;
+                height: auto;
+                object-fit: cover;
+
+                @media screen and (max-width: $breakpoint-lg) {
+                    width: 100%;
+                }
+            }    
+        }
+
+        .heart-info {
+            width: 47%;
+            margin-top: 24px;
+
+            @media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+            }
+            .heart-title {
+                font-size: 36px;
+                font-weight: 700;
+                color: $blue;
+
+                @media screen and (max-width: $breakpoint-lg) {
+                    font-size: 30px;
+                }
+            }
+
+            .heart-text {
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 150%;
+                color:  $dark-gray2;
+                margin-top: 24px;
+            }
+        }
+        
+    }
+
+            
+    .wrapper-heart-icon {
+        margin-top: 60px;
+        display: flex;
+        justify-content: space-between;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .heart-icon-part {
+            width: 22%;
+
+            @media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+            }
+            .heart-icon-img {
+                text-align: center;
+                img {
+                    max-width: 100%;
+                    height: auto;
+                    object-fit: cover;
+                }
+            }
+
+            .heart-icon-title {
+                font-size: 20px;
+                font-weight: 700;
+                line-height: 26px;
+                color: $blue;
+                margin-top: 24px;
+                margin-bottom: 24px;
+                text-align: center;
+            }
+
+            .heart-icon-text {
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 24px;
+                text-align: center;
+                color: $dark-gray2;
+            }
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

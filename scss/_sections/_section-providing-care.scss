@@ -1,0 +1,94 @@
+.section-providing-care {
+    padding: 80px 0;
+    background: $light-blue;
+    position: relative;
+
+    @media screen and (max-width: $breakpoint-lg) {
+        padding: 40px 0;
+    }
+
+    &::after {
+        position: absolute;
+        display: block;
+        content: "";
+        width: 458px;
+        height: 395px;
+        background: url(../img/Frame-providing.png);
+        background-repeat: no-repeat;
+        bottom: -15px;
+        right: -105px;
+    }
+
+    .wrapper-providing-care {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: relative;
+        z-index: 5;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .providing-care-right {
+            width: 47%;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            
+            @media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+            }
+
+            .providing-care-image {
+                width: 120px;
+                height: 120px;
+                img {
+                    width: 100%;
+                    height: auto;
+                    object-fit: cover;
+                }
+
+                @media screen and (max-width: $breakpoint-lg) {
+                    width: 72px;
+                    height: 72px;
+                }
+            }
+        }
+
+        .providing-care-left {
+            width: 47%;
+
+            @media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+            }
+
+            .providing-care-title {
+                font-size: 36px;
+                font-weight: 700;
+                line-height: 47px;
+                color: $blue;
+                text-align: start;
+                margin-bottom: 24px;
+
+                @media screen and (max-width: $breakpoint-lg) {
+                    font-size: 30px;
+                    text-align: center;
+                }
+            }
+
+            .providing-care-text {
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 27px;
+                color: $dark;
+                text-align: start;
+
+                @media screen and (max-width: $breakpoint-lg) {
+                    text-align: center;
+                }
+            }
+        }
+    }    
+}  

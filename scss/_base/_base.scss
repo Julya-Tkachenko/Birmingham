@@ -1,0 +1,173 @@
+* {
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+*, *:before, *:after {
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+:focus, :active {
+    outline: none;
+}
+
+a:focus, a:active {
+    outline: none;
+}
+
+nav, footer, header, aside {
+    display: block;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    font-size: 100%;
+    line-height: 1;
+    font-size: 14px;
+    -ms-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+    font-family: Inter, sans-serif;
+}
+
+input, button, textarea {
+    font-family: inherit;
+}
+
+input::-ms-clear {
+    display: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+button::-moz-focus-inner {
+    padding: 0;
+    border: 0;
+}
+
+a, a:visited {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+ul li {
+    list-style: none;
+}
+
+img {
+    vertical-align: top;
+    max-width: 100%;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+p {
+    margin-top: 0;
+}
+
+.hidden {
+    overflow: hidden;
+}
+
+.btn-default {
+    padding: 16px 16px;
+    border: 1px solid $pink;
+    background: $pink;
+    border-radius: 8px;
+    color: $white;
+    font-size: 16px;
+    display: inline-block;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+        background: $dark-pink;
+        border: 1px solid $dark-pink;
+        border-radius: 8px;
+    }
+}
+
+.btn-primary {
+    padding: 14px 24px;
+    border-radius: 8px;
+    border: 2px solid $middle-blue;
+    font-size: 16px;
+    color: $dark;
+    background: $light-blue;
+    display: inline-block;
+    text-align: center;
+    transition: all 0.3s ease;
+
+    &:hover {
+        border: 2px solid $middle-blue;
+        background-color: $light-blue2;	
+        border-radius: 8px;
+    }
+}
+
+.btn-donate {
+    padding: 16px 64px 16px 24px;
+    text-align: center;
+    color: $white;
+    font-size: 14px;
+    font-weight: 600;
+    border: 2px solid $pink;
+    border-radius: 26px;
+    background: $pink;
+    position: relative;
+    display: inline-block;
+    transition: all 0.3s ease;
+    cursor: pointer;
+
+    &::before {
+    position: absolute;
+    display: block;
+    content: "";
+    width: 52px;
+    height: 51px;
+    background-image: url(../img/Group11.png);
+    top: -3px;
+    right: -2px;
+    background-size: cover;
+    }
+
+    &:hover {
+        background: $dark-pink;
+        border: 2px solid $dark-pink;
+    }
+}
+
+
+.container {
+    padding: 0 30px;
+
+    @media screen and (min-width: $breakpoint-md) {
+        max-width: 708px;
+        margin: 0 auto;
+    }
+
+    @media screen and (min-width: $breakpoint-lg) {
+        max-width: 964px;
+    }
+
+    @media screen and (min-width: $breakpoint-xl) {
+        max-width: 1380px; 
+    }
+
+    @media screen and (min-width: $breakpoint-xxl) {
+        max-width: 1660px; 
+    }
+}

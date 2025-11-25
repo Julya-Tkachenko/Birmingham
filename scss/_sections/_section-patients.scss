@@ -1,0 +1,66 @@
+.section-patients {
+    padding: 80px 0;
+    background: $light-gray;
+
+    @media screen and (max-width: $breakpoint-lg) {
+        padding: 40px 0;
+    }
+
+    .wrapper-patients {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .patients-img {
+            width: 47%;
+            @media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+            }
+            img {
+                max-width: 100%;
+                height: auto;
+                object-fit: cover;
+                @media screen and (max-width: $breakpoint-lg) {
+                    width: 100%;
+                }
+            }
+        }
+
+        .patients-info {
+            width: 47%;
+
+            @media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+            }
+            .patients-title {
+                font-size: 36px;
+                font-weight: 700;
+                line-height: 47px;
+                color: $blue;
+                margin-bottom: 24px;
+
+                @media screen and (max-width: $breakpoint-lg) {
+                    font-size: 30px;
+                    text-align: center;
+                }
+            }
+            
+            .patients-text {
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 24px;
+                color: $dark-gray2;
+            }
+        }   
+    }
+}
+
+
+
+
+

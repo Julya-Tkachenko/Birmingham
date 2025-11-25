@@ -1,0 +1,30 @@
+.section-contact {
+    padding: 101px 0;
+    background: $blue;
+    position: relative;
+
+    &::after {
+        position: absolute;
+        display: block;
+        content: "";
+        width: 295px;
+        height: 255px;
+        background: url(../img/Frame-168about.png) no-repeat;
+        bottom: -13px;
+        right: -45px;
+        }
+
+    .contact-text {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 27px;
+        color: $white;
+    }
+
+    .contact-heading {
+        font-size: 32px;
+        font-weight: 700;
+        color: $white;
+        margin-bottom: 24px;
+    }
+}

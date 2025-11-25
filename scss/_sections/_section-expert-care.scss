@@ -1,0 +1,43 @@
+    .section-expert-care {
+        padding: 110px 0;
+        background: $blue;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            padding: 30px;
+        }
+
+        .expert-care-title {
+           font-size: 25px;
+            font-weight: 700;
+            line-height: 33px;
+            text-align: center;
+            color: $white;
+            margin-bottom: 24px;
+        }
+
+        .expert-care-text {
+            font-size: 20px;
+            font-weight: 600;
+            line-height: 30px;
+            text-align: center;
+            color: $white;
+            margin-bottom: 40px;
+
+            @media screen and (max-width: $breakpoint-lg) {
+                font-size: 18px;
+            }
+        }
+
+        .expert-care-button {
+            text-align: center;
+        
+            .expert-care-btn {
+                display: inline-block;
+
+                @media screen and (max-width: $breakpoint-md) {
+                    display: block;
+                }
+                
+            }
+        }  
+    }  

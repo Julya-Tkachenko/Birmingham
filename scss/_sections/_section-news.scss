@@ -1,0 +1,122 @@
+.section-news {
+    padding: 80px 0;
+    background: #EEF1F8;
+
+    @media screen and (max-width: $breakpoint-lg) {
+        padding: 40px 0;
+    }
+
+    .wrapper-heading {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 53px;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .news-heading {
+            font-size: 36px;
+            font-weight: 700;
+            line-height: 130%;
+            color: #00355F;
+
+            @media screen and (max-width: $breakpoint-lg) {
+                font-size: 30px;
+                text-align: center;
+            }
+        }
+
+        .news-button {
+
+             .news-btn {
+                padding: 14px 24px;
+                border-radius: 8px;
+                border: 1px solid #0793A4;
+                text-align: center;
+                font-size: 16px;
+                font-weight: 600;
+                color: #1E1934;
+                background: #CFDDF3;
+                display: inline-block;
+                transition: all 0.3s ease;
+
+                @media screen and (max-width: $breakpoint-lg) {
+                    display: block;
+                }
+
+                 &:hover {
+                    border: 1px solid $middle-blue;
+                    background-color: $light-blue2;	
+                }
+            }
+        }
+
+    }
+    
+    .news-wrapper {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            flex-direction: column;
+        }
+
+        .news-part {
+            width: 32%;
+
+            @media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+            }
+
+            .news-img {
+                margin-bottom: 30px;
+                img {
+                    max-width: 100%;
+                    height: auto;
+                    object-fit: cover;
+
+                    @media screen and (max-width: $breakpoint-lg) {
+                        width: 100%;
+                    }
+                }
+            }
+
+            .news-subtitle {
+                font-size: 14px;
+                font-weight: 400;
+                color: #62656A;
+                margin-bottom: 8px;
+            }
+
+            .news-title {
+                font-size: 25px;
+                font-weight: 700;
+                color: #00355F;
+                margin-bottom: 24px;
+            }
+            
+            .news-text {
+                font-size: 16px;
+                font-weight: 400;
+                color: #62656A;
+                line-height: 150%;
+            }
+        }     
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

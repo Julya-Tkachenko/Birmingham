@@ -1,0 +1,34 @@
+.section-birmingham {
+    padding: 24px 16px 40px 16px;
+    background: $blue;
+    position: relative;
+
+    @media screen and (max-width: $breakpoint-lg) {
+        padding: 40px 0;
+    }
+
+    &::after {
+        position: absolute;
+        display: block;
+        content: "";
+        width: 123px;
+        height: 106px;
+        background: url(../img/Frame-168about.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        bottom: 2px;
+        right: -6px;
+    }
+
+    .birmingham-heading {
+        font-size: 32px;
+        font-weight: 700;
+        line-height: 42px;
+        color: $white;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            font-size: 30px;
+            text-align: center;
+        }
+    }
+}

@@ -1,0 +1,101 @@
+@import "../_base/variables";
+
+.section-subscription {
+    background: $dark;
+    position: relative;
+    padding: 96px 0;
+
+    @media screen and (max-width: $breakpoint-lg) {
+        padding: 46px 0;
+    }
+
+    &::after {
+        position: absolute;
+        display: block;
+        content: "";
+        width: 318px;
+        height: 274px;
+        background: url(../img/sub-2.png);
+        top: -18px;
+        left: -46px;
+    }
+
+    &::before {
+        position: absolute;
+        display: block;
+        content: "";
+        width: 484px;
+        height: 417px;
+        background: url(../img/sub-1.png);
+        background-repeat: no-repeat;
+        bottom: -26px;
+        right: -102px;
+    }
+
+    .wrapper-subscription {
+        display: flex;
+        justify-content: space-between;
+        background: $blue;
+        border-radius: 8px;
+        padding: 48px 48px;
+        position: relative;
+        z-index: 5;
+        align-items: center;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .subscription-info {
+            width: 53%;
+
+            @media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+            }
+
+            .subscription-title {
+                font-size: 36px;
+                font-weight: 700;
+                line-height: 130%;
+                color: $white;
+                margin-bottom: 16px;
+
+                @media screen and (max-width: $breakpoint-lg) {
+                    font-size: 30px;
+                    text-align: center;
+                }
+            }
+            
+            .subscription-text {
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 150%;
+                color: $white;
+            }
+        }
+        
+        .subscription-button {
+            text-align: center;
+            width: 38%;
+
+            @media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+                .sub-btn {
+                    display: block;
+                }
+            }
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+

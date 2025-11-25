@@ -1,0 +1,30 @@
+.section-gifts {
+    padding: 101px 0;
+    position: relative;
+    background: $blue;
+
+    @media screen and (max-width: $breakpoint-lg) {
+        padding: 24px 16px 40px 16px;
+    }
+
+    &::after {
+        position: absolute;
+        display: block;
+        content: "";
+        width: 295px;
+        height: 254px;
+        background: url(../img/Frame-168gifts.png);
+        background-repeat: no-repeat;
+        bottom: -13px;
+        right: -45px;
+    }
+
+    .gifts-heading {
+        font-size: 48px;
+        font-weight: 700;
+        color: $white;
+        @media screen and (max-width: $breakpoint-lg) {
+                font-size: 32px;
+        }
+    }
+}   

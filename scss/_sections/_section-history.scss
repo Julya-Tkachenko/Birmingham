@@ -1,0 +1,80 @@
+    .section-history {
+        padding: 80px 0;
+        background: $light-blue;
+        position: relative;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            padding: 40px 0;
+        }
+
+        &::before {
+            position: absolute;
+            display: block;
+            content: "";
+            width: 318px;
+            height: 274px;
+            background: url(../img/Frame-169.about.png);
+            background-repeat: no-repeat;
+            top: 0;
+            left: -3px;
+        }
+
+        .wrapper-history {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            @media screen and (max-width: $breakpoint-lg) {
+                flex-direction: column-reverse;
+                gap: 24px;
+                position: relative;
+            }
+
+            .history-image {
+                width: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                .history-icon {
+                    margin-left: 20px;
+                    width: 120px;
+                    height: 120px;
+                    img {
+                        width: 100%;
+                        height: auto;
+                        object-fit: cover;
+                    }
+                }
+            }
+
+            .history-info {
+                width: 47%;
+
+                @media screen and (max-width: $breakpoint-lg) {
+                    width: 100%;
+                }
+
+                .history-heading {
+                    font-size: 36px;
+                    font-weight: 700;
+                    color: $blue;
+                    margin-bottom: 24px;
+                    text-align: left;
+
+                    @media screen and (max-width: $breakpoint-lg) {
+                        text-align: center;
+                        font-size: 30px;
+                    }
+                }
+
+                .history-text {
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 27px;
+                    color: $dark;
+                    text-align: left;
+                }
+            }
+        }
+    } 

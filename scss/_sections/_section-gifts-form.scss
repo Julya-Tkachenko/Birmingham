@@ -1,0 +1,231 @@
+.section-gifts-form {
+    padding: 80px 0;
+    background: $light-gray;
+    @media screen and (max-width: $breakpoint-lg) {
+        padding: 40px 0;
+    }
+
+    .gifts-form-wrapper {
+        display: flex;
+        justify-content: space-between;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            flex-direction: column;
+        }
+
+        .gifts-form-left {
+               width: 47%;
+               
+			@media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+            }
+            .left-title {
+                font-size: 25px;
+                font-weight: 700;
+                line-height: 33px;
+                color: $blue;
+                margin-bottom: 24px;
+
+                @media screen and (max-width: $breakpoint-lg) {
+                    font-size: 20px;
+                    line-height: 26px;
+                }
+            }
+
+            p {
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 24px;
+                color: $dark-gray;
+                margin-bottom: 40px;
+            }
+
+            .left-subtitle {
+                font-size: 19px;
+                font-weight: 700;
+                line-height: 25px;
+                color: $blue;
+                margin-bottom: 24px;
+            }
+        }
+
+        .gifts-form-right {
+            width: 47%;
+            @media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+            }
+            .gifts-form-info {
+                padding: 33px 39px;
+                background: $white;
+                border-radius: 16px;
+                @media screen and (max-width: $breakpoint-lg) {
+                    padding: 32px 16px;
+                } 
+               
+                .gifts-form-heading {
+                     font-size: 25px;
+                    font-weight: 700;
+                    color: $blue;
+                    margin-bottom: 24px;
+
+                    @media screen and (max-width: $breakpoint-lg) {
+                        font-size: 20px;
+                    }
+                }
+
+                .gifts-form {
+                
+                    p {
+                        font-size: 16px;
+                        font-weight: 400;
+                        color: $dark-gray;
+                        margin-bottom: 8px;
+                    }
+
+                    .gifts-form-top {
+                        display: flex;
+                        justify-content: space-between;
+
+                        div {
+                            width: 48%;
+                            @media screen and (max-width: $breakpoint-lg) {
+                                width: 100%;
+                            }
+                        }
+                         
+                        @media screen and (max-width: $breakpoint-lg) {
+                            flex-direction: column;
+                        }
+                        
+
+                        .gifts-text-input {
+                            padding: 14px 20px;
+                            border: 1px solid $dark-gray;
+                            border-radius: 8px;
+                            background: $light-gray;
+                            margin-bottom: 24px;
+                            width: 100%;
+                        }
+                    }
+
+                    .gifts-email-input {
+                        padding: 14px 20px;
+                        border: 1px solid $dark-gray;
+                        border-radius: 8px;
+                        background: $light-gray;
+                        margin-bottom: 24px;
+                        width: 100%;
+                    }
+
+                    .gifts-tel-input {
+                        padding: 14px 20px;
+                        border: 1px solid $dark-gray;
+                        border-radius: 8px;
+                        background: $light-gray;
+                        margin-bottom: 24px;
+                        width: 100%;
+                    }
+
+                    .gifts-address-input {
+                        padding: 14px 20px;
+                        border: 1px solid $dark-gray;
+                        border-radius: 8px;
+                        background: $light-gray;
+                        margin-bottom: 24px;
+                        width: 100%;
+                    }
+
+                    .gifts-pass-input {
+                        padding: 14px 20px;
+                        border: 1px solid $dark-gray;
+                        border-radius: 8px;
+                        background: $light-gray;
+                        margin-bottom: 24px;
+                        width: 100%;
+                    }
+
+                   
+                }
+
+                .gifts-form-bottom {
+                    margin-bottom: 24px;
+
+                     span {
+                        font-size: 16px;
+                        font-weight: 400;
+                        color: $dark-gray;
+
+                        a {
+                            font-size: 16px;
+                            font-weight: 400;
+                            color: $pink;
+                        }
+                     }
+                }
+            }
+        }
+    }
+}
+
+.bottom-button {
+
+    .bottom-btn {
+        padding: 14px 24px;
+        @media screen and (max-width: $breakpoint-lg) {
+            display: block;
+        }
+    }
+}
+
+// @media (min-width:769px) {
+
+//     .section-gifts-form {
+//         padding: 80px 0;
+//         background: $light-gray;
+
+//          .gifts-form-wrapper {
+//             display: flex;
+//             flex-direction: row;
+//             justify-content: space-between;
+
+//             .gifts-form-left {
+//                 width: 47%;
+
+//                 .left-title {
+//                     font-size: 25px;
+//                     font-weight: 700;
+//                     line-height: 33px;
+//                     color: $blue;
+//                     margin-bottom: 24px;
+//                 }
+//             }
+
+//             .gifts-form-right {
+//                 width: 47%;
+
+//                 .gifts-form-info {
+//                     padding: 33px 39px;
+//                     .gifts-form-heading {
+//                         font-size: 25px;
+//                         font-weight: 700;
+//                         color: $blue;
+//                         margin-bottom: 24px;
+//                     }
+
+//                     .gifts-form {
+    
+//                         .gifts-form-top {
+//                             display: flex;
+//                             flex-direction: row;
+//                             justify-content: space-between;
+
+//                             div {
+//                                 width: 48%;
+//                             }
+//                         }
+//                     }
+//                 }    
+//             }
+//         }
+//     }   
+// }

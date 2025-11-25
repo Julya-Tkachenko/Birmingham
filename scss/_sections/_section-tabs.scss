@@ -1,0 +1,123 @@
+.section-tabs {
+    padding: 80px 0;
+
+    @media screen and (max-width: $breakpoint-lg) {
+        padding: 40px 0;
+    }
+    .heading-tabs {
+        font-size: 25px;
+        font-weight: 700;
+        text-align: center;
+        color: $blue;
+        margin-bottom: 24px;
+    }
+
+    .tabs-wrapper {
+        .tabs-nav {
+            display: flex;
+            justify-content: space-between;
+            @media screen and (max-width: $breakpoint-lg) {
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            .tab-btn {
+                width: 49%;
+                padding: 20px;
+                color: $dark;
+                font-size: 16px;
+                font-weight: 700;
+                text-align: center;
+                background-color: $light-gray;
+                display: inline-block;
+                border-radius: 12px;
+
+                @media screen and (max-width: $breakpoint-lg) {
+                    width: 100%;
+                }
+
+                &.active {
+                    color: $white;
+                    border: 2px solid $pink;
+                    background-color: $pink;
+                }
+            }
+        }
+
+        .tabs-content {
+            .tab-content-item {
+                display: none;
+                opacity: 0;
+                margin-top: 65px;
+                transition: all 0.5s ease;
+
+                &.active {
+                    display: block;
+                    opacity: 1;
+                }
+                .panel-wrapper {
+                    display: flex;
+                    justify-content: space-between;
+
+                    @media screen and (max-width: $breakpoint-lg) {
+                        flex-direction: column;
+                        gap: 20px;
+                    }
+
+                    .panel-image {
+                        width: 47%;
+
+                        @media screen and (max-width: $breakpoint-lg) {
+                            width: 100%;
+                        }
+
+                        img {
+                            width: 100%;
+                            height: auto;
+                            object-fit: cover;
+                            border-radius: 8px;
+                        }
+                    }
+
+                    .panel-info {
+                        width: 47%;
+
+                        @media screen and (max-width: $breakpoint-lg) {
+                            width: 100%;
+                        }
+
+                        .panel-part {
+                            padding: 20px 20px;
+                            background: $light-gray;
+                            border-radius: 8px;
+                            margin-bottom: 24px;
+
+                            &:last-child {
+                                margin-bottom: 0;
+                            }
+
+                            .panel-title {
+                                font-size: 19px;
+                                font-weight: 700;
+                                color: $blue;
+                                margin-bottom: 8px;
+                            }
+
+                            p {
+                                font-size: 16px;
+                                font-weight: 400;
+                                line-height: 24px;
+                                color: $dark-gray;
+
+                                a {
+                                    color: $pink;
+                                    text-decoration: underline;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }  
+}

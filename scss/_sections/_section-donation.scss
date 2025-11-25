@@ -1,0 +1,88 @@
+.section-donation {
+    padding: 80px 0;
+
+    @media screen and (max-width: $breakpoint-lg) {
+        padding: 40px 0;
+    }
+
+    .donation-heading {
+        font-size: 36px;
+        font-weight: 700;
+        line-height: 47px;
+        color: $blue;
+        text-align: center;
+        margin-bottom: 24px;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            font-size: 30px;
+            text-align: center;
+        }
+    }
+
+    .donation-info {
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        color: $dark-gray;
+        text-align: center;
+        margin-bottom: 64px;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            margin-bottom: 34px;
+        }
+    }
+
+    .wrapper-donation {
+        display: flex;
+        justify-content: space-between;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .donation-part {
+            width: 31%;
+
+            @media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+            }
+
+            .donation-img {
+                text-align: center;
+                margin-bottom: 24px;
+                img {
+                    max-width: 100%;
+                    height: auto;
+                    object-fit: cover;
+                }
+            }
+            
+            .donation-title {
+                font-size: 20px;
+                font-weight: 700;
+                line-height: 26px;
+                text-align: center;
+                color: $blue;
+                margin-bottom: 24px;
+            }
+            
+            .donation-text {
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 24px;
+                text-align: center;
+                color: $dark-gray;
+            }
+        }
+    }
+}
+
+
+
+
+
+
+
+
+

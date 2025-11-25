@@ -1,0 +1,333 @@
+// .section-need-us {
+//     padding: 24px 0;
+//     background: $dark;
+
+//     .need-us-wrapper {
+//         display: flex;
+//         flex-direction: column-reverse;
+
+//         .need-left-part {
+//             padding: 20px 40px;
+//             background: $white;
+
+//             .need-title {
+//                 font-size: 22px;
+//                 font-weight: 700;
+//                 line-height: 29px;
+//                 text-align: center;
+//                 color: $blue;
+//                 margin-bottom: 28px;
+//             }
+
+//             .need-wrapper-tabs {
+//                 display: flex;
+//                 flex-direction: column;
+//                 align-items: center;
+
+//                 .need-radio {
+//                     display: none;
+//                 }
+
+//                 .need-tabs-one {
+//                     background: $light-gray;
+//                     margin-bottom: 28px;
+//                     text-align: center;
+//                     border-radius: 8px;
+//                     box-shadow: 0 1px 0 $middle-gray;
+//                     display: flex;
+//                     justify-content: space-between;
+//                     width: 100%;
+
+
+//                     .need-tab1 {
+//                         padding: 16px 36px;
+//                         //background: $pink;
+//                         text-align: center;
+//                         color: $dark;
+//                         display: inline-block;
+//                         cursor: pointer;
+//                         border-radius: 8px;
+//                         width: 49%;
+//                     }
+
+//                     .need-tab2 {
+//                         padding: 16px 36px;
+//                         background: $light-gray;
+//                         text-align: center;
+//                         color: $dark;
+//                         display: inline-block;
+//                         cursor: pointer;
+//                         border-radius: 8px;
+//                         width: 49%;
+//                     }
+//                 }
+
+//                 .need-panels {
+//                     width: 100%;
+
+//                     .title-need-panel {
+//                         font-size: 19px;
+//                         font-weight: 700;
+//                         line-height: 25px;
+//                         color: $pink;
+//                         text-align: center;
+//                         margin-bottom: 17px;
+//                     }  
+                            
+//                     .need-panel-wrapper {
+//                         display: flex;
+//                         justify-content: space-between;
+
+//                         .need-panel-button {
+//                             width: 23%;
+//                             margin-bottom: 17px;
+
+//                             .need-panel-btn {
+//                                 padding: 20px 17px;
+//                                 background: $light-gray;
+//                                 color: $dark;
+//                                 font-size: 20px;
+//                                 font-weight: 700;
+//                                 text-align: center;
+//                                 border-radius: 8px;
+//                                 display: block;
+//                             }
+
+//                             .need-panel-btn2 {
+//                                 padding: 20px 17px;
+//                                 background: $pink;
+//                                 color: $white;
+//                                 font-size: 20px;
+//                                 font-weight: 700;
+//                                 text-align: center;
+//                                 border-radius: 8px;
+//                                 display: block; 
+//                             }
+//                         }
+//                     }
+
+//                     .need-form {
+
+//                         p {
+//                             font-size: 16px;
+//                             font-weight: 400;
+//                             line-height: 24px;
+//                             text-align: center;
+//                             color: $dark;
+//                             margin-bottom: 8px;
+//                         }
+
+//                         .need-input-text {
+//                             padding: 13px 20px;
+//                             border: 1px solid $light-gray2;
+//                             background: $light-gray;
+//                             border-radius: 8px;
+//                             color: $dark;
+//                             width: 100%;
+//                         }
+//                     }
+
+//                     .need-us-button {
+//                         margin-top: 24px;
+//                     }    
+//                 }
+//             }
+//         }
+
+//         .need-right-part {
+//             overflow: hidden;
+//             border-top-left-radius: 16px;
+//         }
+//     }
+// }
+
+.section-need-us {
+    padding: 80px 0;
+    background: $dark;
+    position: relative;
+
+    @media screen and (max-width: $breakpoint-lg) {
+        padding: 40px 0;
+    }
+
+    &::after {
+        position: absolute;
+        display: block;
+        content: "";
+        width: 318px;
+        height: 274px;
+        background: url(../img/sub-2.png);
+        top: -18px;
+        left: -46px;
+    }
+
+    &::before {
+        position: absolute;
+        display: block;
+        content: "";
+        width: 484px;
+        height: 417px;
+        background: url(../img/sub-1.png);
+        bottom: -26px;
+        right: -102px;
+    }
+
+    .need-us-wrapper {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: $white;
+        border-radius: 16px;
+        overflow: hidden;
+
+        @media screen and (max-width: $breakpoint-lg) {
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .need-left-part {
+            width: 52%;
+            padding: 20px 40px;
+            background: $white;
+
+            @media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+            }
+
+            .need-title {
+                font-size: 22px;
+                font-weight: 700;
+                line-height: 29px;
+                text-align: center;
+                color: $blue;
+                margin-bottom: 28px;
+            }
+
+            .need-tabs-wrapper {
+                .need-tabs-nav {
+                    display: flex;
+                    justify-content: space-between;
+
+                    .tab-btn {
+                        width: 49%;
+                        padding: 20px;
+                        color: $dark;
+                        font-size: 16px;
+                        font-weight: 700;
+                        text-align: center;
+                        background-color: $light-gray;
+                        display: inline-block;
+                        border-radius: 12px;
+
+                        &.active {
+                            color: $white;
+                            border: 2px solid $pink;
+                            background-color: $pink;
+                        }
+                    }
+                }
+
+                .need-tabs-content {
+                    .need-tab-content-item {
+                        display: none;
+                        opacity: 0;
+                        margin-top: 65px;
+                        transition: all 0.5s ease;
+
+                        &.active {
+                            display: block;
+                            opacity: 1;
+                        }
+
+                        .title-need-content {
+                            font-size: 19px;
+                            font-weight: 700;
+                            line-height: 25px;
+                            color: $pink;
+                            text-align: center;
+                            margin-bottom: 17px;
+                        }
+
+                        .need-content-wrapper {
+                            display: flex;
+                            justify-content: space-between;
+                            gap: 30px;
+
+                            .need-content-button {
+                                width: 23%;
+                                margin-bottom: 17px;
+                                .need-content-btn {
+                                    padding: 20px 17px;
+                                    background: $light-gray;
+                                    color: $dark;
+                                    font-size: 20px;
+                                    font-weight: 700;
+                                    text-align: center;
+                                    border-radius: 8px;
+                                    display: block;
+
+                                     &.active {
+                                        color: $white;
+                                        border: 2px solid $pink;
+                                        background-color: $pink;
+                                    }
+                                }
+                            }
+                        }
+
+                        .need-form {
+
+                            p {
+                                font-size: 16px;
+                                font-weight: 400;
+                                line-height: 24px;
+                                text-align: center;
+                                color: $dark;
+                                margin-bottom: 8px;
+                            }
+
+                            .need-input-text {
+                                padding: 13px 20px;
+                                border: 1px solid $light-gray2;
+                                background: $light-gray;
+                                border-radius: 8px;
+                                color: $dark;
+                                width: 100%;
+                            }
+                        }
+
+                        .need-us-button {
+                            margin-top: 24px;
+                            .need-us-btn {
+                                @media screen and (max-width: $breakpoint-lg) {
+                                    display: block;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .need-right-part {
+            width: 47%;
+           
+            overflow: hidden;
+            @media screen and (max-width: $breakpoint-lg) {
+                width: 100%;
+                border-top-left-radius: 16px;
+            }
+
+            .need-image {
+                img {
+                    width: 100%;
+                    height: auto;
+                    object-fit: cover;
+                    @media screen and (max-width: $breakpoint-lg) {
+                        border-radius: 16px;
+                    }
+                }
+            }
+        }
+    }
+}   
